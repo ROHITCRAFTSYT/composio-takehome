@@ -58,6 +58,7 @@ python -m agent.checks --stage pass1     # L1 + L2
 python -m agent.critic --apps 1-100      # pass 2
 python -m agent.checks --stage pass2
 python -m agent.score                    # accuracy vs gold
+python -m pytest -q                      # offline unit tests (also run in CI)
 python -m agent.build_site               # site/index.html
 ```
 
